@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="Live control: shows open apps in real time and sits quietly in tray">
+  <style>
+    :root { --card:#24101b; --border:#6b2146; --fg:#fff5f9; --sub:#f4b6d0; --a:#ff8fba; }
+    @media (prefers-color-scheme: light) {
+      :root { --card:#fff3f8; --border:#f4a6c6; --fg:#4a0d2b; --sub:#8a3a62; --a:#c2306b; }
+    }
+    .h { font: 700 20px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--fg); }
+    .p { font: 400 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--sub); }
+  </style>
+  <rect x="1" y="1" width="398" height="158" rx="14" fill="var(--card)" stroke="var(--border)" stroke-width="2"/>
+  <rect x="24" y="24" width="44" height="44" rx="12" fill="var(--a)" fill-opacity=".18"/>
+  <path transform="translate(34 34)" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z" fill="none" stroke="var(--a)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="h" x="24" y="104">Live &amp; simple</text>
+  <text class="p" x="24" y="130">Updates as you open or close apps. Zero clutter.</text>
+</svg>

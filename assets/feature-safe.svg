@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="Safe and reversible: protects games, voice chat, and restores on turn off">
+  <style>
+    :root { --card:#24101b; --border:#6b2146; --fg:#fff5f9; --sub:#f4b6d0; --a:#ff8fba; }
+    @media (prefers-color-scheme: light) {
+      :root { --card:#fff3f8; --border:#f4a6c6; --fg:#4a0d2b; --sub:#8a3a62; --a:#c2306b; }
+    }
+    .h { font: 700 20px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--fg); }
+    .p { font: 400 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--sub); }
+  </style>
+  <rect x="1" y="1" width="398" height="158" rx="14" fill="var(--card)" stroke="var(--border)" stroke-width="2"/>
+  <rect x="24" y="24" width="44" height="44" rx="12" fill="var(--a)" fill-opacity=".18"/>
+  <path transform="translate(34 34)" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="var(--a)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="h" x="24" y="104">Safe &amp; reversible</text>
+  <text class="p" x="24" y="130">Protects Discord, anti-cheat, and unsaved work.</text>
+</svg>

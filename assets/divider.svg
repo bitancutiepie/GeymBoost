@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" role="img" aria-label="divider">
+  <style>
+    :root { --a:#ff8fba; --b:#ff5c9c; }
+    @media (prefers-color-scheme: light) { :root { --a:#ff8fba; --b:#c2306b; } }
+  </style>
+  <defs>
+    <linearGradient id="d" x1="0" x2="1">
+      <stop offset="0" stop-color="var(--a)" stop-opacity="0"/>
+      <stop offset=".5" stop-color="var(--b)"/>
+      <stop offset="1" stop-color="var(--a)" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1280" height="2" fill="url(#d)"/>
+  <circle cx="640" cy="12" r="5" fill="var(--b)"/>
+</svg>

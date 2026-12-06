@@ -1,0 +1,93 @@
+<Window x:Class="GameBoost.UI.WhitelistDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Manage App Lists &amp; Whitelist"
+        Icon="pack://application:,,,/Assets/app.ico"
+        Width="520"
+        Height="560"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResize"
+        Background="{StaticResource BgWin}"
+        Foreground="{StaticResource InkBrush}"
+        FontFamily="{StaticResource PixelBodyFont}">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="PROTECTED APPS (NEVER CLOSED — one per line, without .exe)"
+                   FontFamily="{StaticResource PixelDisplayFont}"
+                   FontSize="8.5"
+                   Foreground="{StaticResource DeepPinkBrush}"
+                   Margin="0,0,0,4" />
+        <TextBox x:Name="ProtectedBox"
+                 Grid.Row="1"
+                 AcceptsReturn="True"
+                 VerticalScrollBarVisibility="Auto"
+                 Background="#FFFFFF"
+                 Foreground="{StaticResource InkBrush}"
+                 BorderBrush="#F0A3C3"
+                 BorderThickness="2"
+                 FontFamily="Consolas"
+                 FontSize="12"
+                 Padding="8"
+                 Margin="0,0,0,10" />
+
+        <TextBlock Grid.Row="2"
+                   Text="HEAVY APPS (PRE-SELECTED TO CLOSE)"
+                   FontFamily="{StaticResource PixelDisplayFont}"
+                   FontSize="8.5"
+                   Foreground="{StaticResource DeepPinkBrush}"
+                   Margin="0,0,0,4" />
+        <TextBox x:Name="HeavyBox"
+                 Grid.Row="3"
+                 AcceptsReturn="True"
+                 VerticalScrollBarVisibility="Auto"
+                 Background="#FFFFFF"
+                 Foreground="{StaticResource InkBrush}"
+                 BorderBrush="#F0A3C3"
+                 BorderThickness="2"
+                 FontFamily="Consolas"
+                 FontSize="12"
+                 Padding="8"
+                 Margin="0,0,0,10" />
+
+        <TextBlock Grid.Row="4"
+                   Text="TRAY UTILITIES (CLOSED ON · AUTO-RELAUNCHED OFF)"
+                   FontFamily="{StaticResource PixelDisplayFont}"
+                   FontSize="8.5"
+                   Foreground="{StaticResource DeepPinkBrush}"
+                   Margin="0,0,0,4" />
+        <TextBox x:Name="UtilityBox"
+                 Grid.Row="5"
+                 AcceptsReturn="True"
+                 VerticalScrollBarVisibility="Auto"
+                 Background="#FFFFFF"
+                 Foreground="{StaticResource InkBrush}"
+                 BorderBrush="#F0A3C3"
+                 BorderThickness="2"
+                 FontFamily="Consolas"
+                 FontSize="12"
+                 Padding="8"
+                 Margin="0,0,0,12" />
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Cancel"
+                    Style="{StaticResource ClayButton}"
+                    Click="OnCancelClick"
+                    Margin="0,0,8,0" />
+            <Button Content="Save Lists"
+                    Style="{StaticResource ClayButton}"
+                    Background="{StaticResource PinkBrush}"
+                    Foreground="#4A0D2B"
+                    Click="OnSaveClick" />
+        </StackPanel>
+    </Grid>
+</Window>
