@@ -6,7 +6,7 @@
   <b>Get smoother games in one click, then switch your PC right back to normal when you're done.</b>
 </p>
 
-> **Note — Personal Machine Build:** This app is tuned specifically for my own Windows 11 laptop (11th Gen Intel i5-1155G7, Intel Iris Xe 100 Hz, Intel Wi-Fi 6 AX201, and Huawei PC Manager services). If you want to use it on your own PC, check [Adapting it for your own PC](#adapting-it-for-your-own-pc) below.
+> **Adaptive Setup Included:** Download `GameBoost-Setup.exe` from [Releases](https://github.com/bitancutiepie/GeymBoost/releases) — it scans your PC's CPU, graphics card, memory, Wi-Fi/Ethernet, and laptop brand during install and adapts automatically! *(Originally built and tested on a Windows 11 Huawei Intel i5-1155G7 / Iris Xe laptop.)*
 
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
@@ -47,41 +47,38 @@ Background browsers, updaters, and stray apps eat up memory and cause random lag
 
 ## Quick start
 
-### Option 1: Open the app
+### Option 1: One-click Setup Installer (Recommended)
 
-Build the app and launch it:
+1. Download **`GameBoost-Setup.exe`** from the [latest GitHub Release](https://github.com/bitancutiepie/GeymBoost/releases/latest).
+2. Run it — the Setup Wizard scans your PC specs, picks safe defaults for your hardware, and lets you review everything before installing.
+3. Launch **GameBoost** from your Start Menu or Desktop shortcut (can also be uninstalled cleanly from Windows **Settings → Apps**).
 
-```powershell
-dotnet build src/GameBoost/GameBoost.csproj -c Release --nologo
-Start-Process ".\src\GameBoost\bin\Release\net8.0-windows\GameBoost.exe"
-```
-
-### Option 2: Try it safely first (Dry-Run)
-
-Want to test the buttons and app list without changing any real PC settings? Run with `--dry-run`:
-
-```powershell
-Start-Process ".\src\GameBoost\bin\Release\net8.0-windows\GameBoost.exe" -ArgumentList "--dry-run"
-```
-
-### Run tests
+### Option 2: Build from source
 
 Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) on Windows 11:
 
 ```powershell
 dotnet test --nologo
+.\build-installer.ps1
+```
+
+Or run the app directly in safe preview mode (`--dry-run`) without changing any real PC settings:
+
+```powershell
+dotnet build src/GameBoost/GameBoost.csproj -c Release --nologo
+Start-Process ".\src\GameBoost\bin\Release\net8.0-windows\GameBoost.exe" -ArgumentList "--dry-run"
 ```
 
 ## Adapting it for your own PC
 
-Because the default lists match my laptop's installed apps and Huawei background services, you should tweak one file before building for your own machine:
+The Setup Wizard handles hardware, power mode, Wi-Fi vs. Ethernet, and brand detection automatically. If you also want to customize which apps or background services are targeted by default:
 
-1. Open [AppConfig.cs](src/GameBoost/Core/Models/AppConfig.cs) and adjust:
+1. Open [AppConfig.cs](src/GameBoost/Core/Models/AppConfig.cs) (or click **Whitelist** inside the app) and adjust:
    - `HeavyAppsToClose` — apps you want closed before gaming (browsers, editors, etc.)
    - `UtilityAppsToPauseAndRelaunch` — tray apps to close while gaming and reopen afterward
-   - `TargetServices` — background Windows or laptop-brand services to pause while gaming
-   - `ProtectedProcesses` / `HardProtectedServices` — games, voice chat, and brand-specific fan/audio services you never want touched
-2. Rebuild and test with `--dry-run` first to make sure everything behaves the way you expect.
+   - `TargetServices` — background Windows or brand services to pause while gaming
+   - `ProtectedProcesses` / `HardProtectedServices` — games, voice chat, and fan/audio services you never want touched
+2. Run `.\build-installer.ps1` to rebuild `dist\GameBoost-Setup.exe`.
 
 ## Safety
 

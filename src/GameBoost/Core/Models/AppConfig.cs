@@ -2,6 +2,9 @@ namespace GameBoost.Core.Models;
 
 public sealed class AppConfig
 {
+    public string? MachineSummary { get; set; }
+    public string? HighPerformancePlanGuid { get; set; }
+
     public bool EnablePowerOverlay { get; set; } = true;
     public bool EnableAppCloser { get; set; } = true;
     public bool EnableServicePauser { get; set; } = true;
@@ -103,6 +106,12 @@ public sealed class AppConfig
         "MBAMainService",
         "IntelAudioService",
         "SenaryAudioApp.Svc",
+        "ArmouryCrateService",
+        "AsusOptimization",
+        "LenovoVantageService",
+        "ImControllerService",
+        "NVDisplay.ContainerLocalSystem",
+        "AMD External Events Utility",
         "AudioSrv",
         "AudioEndpointBuilder",
         "WlanSvc",

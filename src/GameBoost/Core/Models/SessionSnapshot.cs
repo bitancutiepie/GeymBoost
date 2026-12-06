@@ -11,6 +11,7 @@ public sealed class SessionSnapshot
     public double RamAvailableAfterMb { get; set; }
 
     public string? PreviousPowerOverlayGuid { get; set; }
+    public string? PreviousPowerPlanGuid { get; set; }
 
     public List<ClosedAppRecord> ClosedUtilities { get; set; } = [];
     public List<ClosedAppRecord> ClosedHeavyApps { get; set; } = [];

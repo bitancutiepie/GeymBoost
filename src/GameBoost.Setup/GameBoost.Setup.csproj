@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>GameBoost-Setup</AssemblyName>
+    <RootNamespace>GameBoost.Setup</RootNamespace>
+    <ApplicationManifest>..\GameBoost\app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>..\GameBoost\Assets\app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\GameBoost\Core\Interop\DisplayNative.cs" Link="Core\Interop\DisplayNative.cs" />
+    <Compile Include="..\GameBoost\Core\Interop\MemoryPurgeNative.cs" Link="Core\Interop\MemoryPurgeNative.cs" />
+    <Compile Include="..\GameBoost\Core\Interop\PowerOverlayNative.cs" Link="Core\Interop\PowerOverlayNative.cs" />
+    <Compile Include="..\GameBoost\Core\Interop\WlanNative.cs" Link="Core\Interop\WlanNative.cs" />
+    <Compile Include="..\GameBoost\Core\Models\AppConfig.cs" Link="Core\Models\AppConfig.cs" />
+    <Compile Include="..\GameBoost\Core\Models\HardwareProfile.cs" Link="Core\Models\HardwareProfile.cs" />
+    <Compile Include="..\GameBoost\Core\Services\ConfigStore.cs" Link="Core\Services\ConfigStore.cs" />
+    <Compile Include="..\GameBoost\Core\Services\HardwareProfiler.cs" Link="Core\Services\HardwareProfiler.cs" />
+    <Compile Include="..\GameBoost\Core\Services\RecoveryTaskManager.cs" Link="Core\Services\RecoveryTaskManager.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="..\GameBoost\Assets\app.ico" Link="Assets\app.ico" />
+    <Resource Include="..\GameBoost\Assets\Fonts\PressStart2P-Regular.ttf" Link="Assets\Fonts\PressStart2P-Regular.ttf" />
+    <Resource Include="..\GameBoost\Assets\Fonts\PixelifySans.ttf" Link="Assets\Fonts\PixelifySans.ttf" />
+  </ItemGroup>
+
+  <ItemGroup Condition="Exists('Payload\GameBoostPayload.zip')">
+    <EmbeddedResource Include="Payload\GameBoostPayload.zip" LogicalName="GameBoost.Setup.Payload.GameBoostPayload.zip" />
+  </ItemGroup>
+
+</Project>

@@ -11,6 +11,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{55B21F4A-629
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameBoost", "src\GameBoost\GameBoost.csproj", "{08CD1088-011E-4C80-A33B-815C097A6A4A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameBoost.Setup", "src\GameBoost.Setup\GameBoost.Setup.csproj", "{C82A7103-3E17-46D5-8ABD-7B3E514A1B66}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -28,9 +30,14 @@ Global
 		{08CD1088-011E-4C80-A33B-815C097A6A4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{08CD1088-011E-4C80-A33B-815C097A6A4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{08CD1088-011E-4C80-A33B-815C097A6A4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C82A7103-3E17-46D5-8ABD-7B3E514A1B66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C82A7103-3E17-46D5-8ABD-7B3E514A1B66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C82A7103-3E17-46D5-8ABD-7B3E514A1B66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C82A7103-3E17-46D5-8ABD-7B3E514A1B66}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{8FD70303-ACD8-4856-AF90-6B423CEB60A4} = {0E407C1E-F224-4EC9-9E18-4506FA3770F2}
 		{08CD1088-011E-4C80-A33B-815C097A6A4A} = {55B21F4A-6298-4204-A014-A5A51518C789}
+		{C82A7103-3E17-46D5-8ABD-7B3E514A1B66} = {55B21F4A-6298-4204-A014-A5A51518C789}
 	EndGlobalSection
 EndGlobal

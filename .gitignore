@@ -6,3 +6,7 @@ obj/
 *.tmp
 TestResults/
 publish/
+artifacts/
+dist/
+src/GameBoost.Setup/Payload/
+
