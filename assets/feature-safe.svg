@@ -1,15 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="Safe and reversible: protects games, voice chat, and restores on turn off">
   <style>
-    :root { --card:#24101b; --border:#6b2146; --fg:#fff5f9; --sub:#f4b6d0; --a:#ff8fba; }
+    :root { --card:#3a1529; --lip:#9d2456; --rim:#ff8fba; --fg:#fff5f9; --sub:#f6bdd5; --a:#ff8fba; }
     @media (prefers-color-scheme: light) {
-      :root { --card:#fff3f8; --border:#f4a6c6; --fg:#4a0d2b; --sub:#8a3a62; --a:#c2306b; }
+      :root { --card:#fff3f8; --lip:#f0a3c3; --rim:#ff8fba; --fg:#c2306b; --sub:#8a3a62; --a:#c2306b; }
     }
     .h { font: 700 20px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--fg); }
-    .p { font: 400 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--sub); }
+    .p { font: 500 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--sub); }
+    .sh { animation: sh 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .sp { animation: sp 2.4s ease-in-out .6s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes sh { 0%,100%{transform:scale(1)} 50%{transform:scale(1.07)} }
+    @keyframes sp { 0%,100%{opacity:.3;transform:scale(.8)} 50%{opacity:1;transform:scale(1.15)} }
   </style>
-  <rect x="1" y="1" width="398" height="158" rx="14" fill="var(--card)" stroke="var(--border)" stroke-width="2"/>
-  <rect x="24" y="24" width="44" height="44" rx="12" fill="var(--a)" fill-opacity=".18"/>
-  <path transform="translate(34 34)" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="var(--a)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text class="h" x="24" y="104">Safe &amp; reversible</text>
-  <text class="p" x="24" y="130">Protects Discord, anti-cheat, and unsaved work.</text>
+  <rect x="4" y="10" width="392" height="146" rx="18" fill="var(--lip)"/>
+  <rect x="4" y="4" width="392" height="146" rx="18" fill="var(--card)" stroke="var(--rim)" stroke-width="2"/>
+  <rect x="24" y="22" width="46" height="46" rx="14" fill="var(--a)" fill-opacity=".18"/>
+  <path class="sh" transform="translate(35 33)" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="var(--a)" fill-opacity=".28" stroke="var(--a)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="sp" transform="translate(354 24) scale(2)" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--rim)"/>
+  <text class="h" x="24" y="102">Safe &amp; reversible</text>
+  <text class="p" x="24" y="128">Protects Discord, anti-cheat, and unsaved work.</text>
 </svg>

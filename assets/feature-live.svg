@@ -1,15 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="Live control: shows open apps in real time and sits quietly in tray">
   <style>
-    :root { --card:#24101b; --border:#6b2146; --fg:#fff5f9; --sub:#f4b6d0; --a:#ff8fba; }
+    :root { --card:#3a1529; --lip:#9d2456; --rim:#ff8fba; --fg:#fff5f9; --sub:#f6bdd5; --a:#ff8fba; }
     @media (prefers-color-scheme: light) {
-      :root { --card:#fff3f8; --border:#f4a6c6; --fg:#4a0d2b; --sub:#8a3a62; --a:#c2306b; }
+      :root { --card:#fff3f8; --lip:#f0a3c3; --rim:#ff8fba; --fg:#c2306b; --sub:#8a3a62; --a:#c2306b; }
     }
     .h { font: 700 20px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--fg); }
-    .p { font: 400 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--sub); }
+    .p { font: 500 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif; fill: var(--sub); }
+    .ht { animation: ht 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .dot { animation: dot 1.6s ease-in-out infinite; }
+    @keyframes ht { 0%,100%{transform:scale(1)} 40%{transform:scale(1.14)} }
+    @keyframes dot { 0%,100%{opacity:.4} 50%{opacity:1} }
   </style>
-  <rect x="1" y="1" width="398" height="158" rx="14" fill="var(--card)" stroke="var(--border)" stroke-width="2"/>
-  <rect x="24" y="24" width="44" height="44" rx="12" fill="var(--a)" fill-opacity=".18"/>
-  <path transform="translate(34 34)" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z" fill="none" stroke="var(--a)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text class="h" x="24" y="104">Live &amp; simple</text>
-  <text class="p" x="24" y="130">Updates as you open or close apps. Zero clutter.</text>
+  <rect x="4" y="10" width="392" height="146" rx="18" fill="var(--lip)"/>
+  <rect x="4" y="4" width="392" height="146" rx="18" fill="var(--card)" stroke="var(--rim)" stroke-width="2"/>
+  <rect x="24" y="22" width="46" height="46" rx="14" fill="var(--a)" fill-opacity=".18"/>
+  <path class="ht" transform="translate(36 35) scale(3)" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--a)"/>
+  <circle class="dot" cx="364" cy="34" r="6" fill="#10b981"/>
+  <text class="h" x="24" y="102">Live &amp; simple</text>
+  <text class="p" x="24" y="128">Updates as you open or close apps. Zero clutter.</text>
 </svg>

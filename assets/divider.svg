@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" role="img" aria-label="divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" role="img" aria-label="Pixel pink animated divider">
   <style>
     :root { --a:#ff8fba; --b:#ff5c9c; }
     @media (prefers-color-scheme: light) { :root { --a:#ff8fba; --b:#c2306b; } }
+    .beat { animation: beat 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes beat { 0%,100%{transform:scale(1)} 50%{transform:scale(1.22)} }
   </style>
   <defs>
     <linearGradient id="d" x1="0" x2="1">
@@ -10,6 +12,10 @@
       <stop offset="1" stop-color="var(--a)" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="11" width="1280" height="2" fill="url(#d)"/>
-  <circle cx="640" cy="12" r="5" fill="var(--b)"/>
+  <rect x="40" y="11" width="1200" height="3" rx="1.5" fill="url(#d)" stroke-dasharray="10 8"/>
+  <circle cx="0" cy="12.5" r="4" fill="var(--a)">
+    <animate attributeName="cx" values="60;1220;60" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <path class="beat" transform="translate(628 3) scale(3)" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--b)"/>
 </svg>
