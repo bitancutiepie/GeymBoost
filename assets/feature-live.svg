@@ -14,7 +14,7 @@
   <rect x="4" y="10" width="392" height="146" rx="18" fill="var(--lip)"/>
   <rect x="4" y="4" width="392" height="146" rx="18" fill="var(--card)" stroke="var(--rim)" stroke-width="2"/>
   <rect x="24" y="22" width="46" height="46" rx="14" fill="var(--a)" fill-opacity=".18"/>
-  <path class="ht" transform="translate(36 35) scale(3)" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--a)"/>
+  <g transform="translate(36 35) scale(3)"><path class="ht" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--a)"/></g>
   <circle class="dot" cx="364" cy="34" r="6" fill="#10b981"/>
   <text class="h" x="24" y="102">Live &amp; simple</text>
   <text class="p" x="24" y="128">Updates as you open or close apps. Zero clutter.</text>

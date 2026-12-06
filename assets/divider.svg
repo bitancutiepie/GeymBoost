@@ -17,5 +17,5 @@
     <animate attributeName="cx" values="60;1220;60" dur="5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/>
   </circle>
-  <path class="beat" transform="translate(628 3) scale(3)" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--b)"/>
+  <g transform="translate(628 3) scale(3)"><path class="beat" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--b)"/></g>
 </svg>

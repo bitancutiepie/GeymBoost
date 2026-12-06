@@ -14,8 +14,8 @@
   <rect x="4" y="10" width="392" height="146" rx="18" fill="var(--lip)"/>
   <rect x="4" y="4" width="392" height="146" rx="18" fill="var(--card)" stroke="var(--rim)" stroke-width="2"/>
   <rect x="24" y="22" width="46" height="46" rx="14" fill="var(--a)" fill-opacity=".18"/>
-  <path class="sh" transform="translate(35 33)" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="var(--a)" fill-opacity=".28" stroke="var(--a)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path class="sp" transform="translate(354 24) scale(2)" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--rim)"/>
+  <g transform="translate(35 33)"><path class="sh" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="var(--a)" fill-opacity=".28" stroke="var(--a)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g transform="translate(354 24) scale(2)"><path class="sp" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--rim)"/></g>
   <text class="h" x="24" y="102">Safe &amp; reversible</text>
   <text class="p" x="24" y="128">Protects Discord, anti-cheat, and unsaved work.</text>
 </svg>

@@ -68,13 +68,14 @@
   <rect x="378" y="221" width="144" height="29" rx="10" fill="var(--win)"/>
   <text class="chip" x="450" y="240" text-anchor="middle">100% REVERSIBLE</text>
 
-  <!-- Floating sparkles & hearts -->
-  <path class="twinkle" transform="translate(885 110) scale(2.6)" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--pink)"/>
-  <path class="twinkle2" transform="translate(1165 124) scale(2.2)" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--deep)"/>
-  <path class="bob2" transform="translate(910 210) scale(3)" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--pink)"/>
+  <!-- Floating sparkles & hearts (outer <g> holds position so CSS @keyframes never overrides translate) -->
+  <g transform="translate(885 110) scale(2.6)"><path class="twinkle" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--pink)"/></g>
+  <g transform="translate(1165 124) scale(2.2)"><path class="twinkle2" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--deep)"/></g>
+  <g transform="translate(910 210) scale(3)"><path class="bob2" d="M1 1h2v1h2V1h2v3H6v1H5v1H3V5H2V4H1z" fill="var(--pink)"/></g>
 
   <!-- Animated cute white gaming cat mascot -->
-  <g class="bob" transform="translate(965 88)">
+  <g transform="translate(980 88)">
+  <g class="bob">
     <!-- Headset band -->
     <path d="M30 78 C30 16, 150 16, 150 78" fill="none" stroke="#c2306b" stroke-width="11" stroke-linecap="round"/>
     <!-- Cat ears -->
@@ -107,5 +108,6 @@
     <circle cx="113" cy="141" r="3" fill="#ff9cc2"/>
     <circle cx="106" cy="147" r="3" fill="#ffe3ee"/>
     <circle cx="99" cy="141" r="3" fill="#ff8fba"/>
+  </g>
   </g>
 </svg>

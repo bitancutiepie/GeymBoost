@@ -14,8 +14,8 @@
   <rect x="4" y="10" width="392" height="146" rx="18" fill="var(--lip)"/>
   <rect x="4" y="4" width="392" height="146" rx="18" fill="var(--card)" stroke="var(--rim)" stroke-width="2"/>
   <rect x="24" y="22" width="46" height="46" rx="14" fill="var(--a)" fill-opacity=".18"/>
-  <path class="zap" transform="translate(35 33)" d="M13 2 3 14h7l-1 8 10-12h-7z" fill="var(--a)" fill-opacity=".28" stroke="var(--a)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path class="sp" transform="translate(354 24) scale(2)" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--rim)"/>
+  <g transform="translate(35 33)"><path class="zap" d="M13 2 3 14h7l-1 8 10-12h-7z" fill="var(--a)" fill-opacity=".28" stroke="var(--a)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g transform="translate(354 24) scale(2)"><path class="sp" d="M3 0h2v3h3v2H5v3H3V5H0V3h3z" fill="var(--rim)"/></g>
   <text class="h" x="24" y="102">Smoother games</text>
   <text class="p" x="24" y="128">Frees memory and cuts Wi-Fi lag spikes.</text>
 </svg>
